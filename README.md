@@ -18,31 +18,38 @@ I build things that work — and when something breaks, I fix it.
 ## My Projects
 
 
-<a href="https://wa-web-designer.netlify.app/" target="_blank">
-  <h3>WhatsApp Web Designer — Browser Extension &nbsp;<img src="WhatsApp_icon-128.png" alt="icon" width="36" align="center"/></h3>
+<a href="https://wawebdesigner.com" target="_blank">
+  <h3>WhatsApp Web Designer — Extension + Community Gallery &nbsp;<img src="WhatsApp_icon-128.png" alt="" width="36" align="center"/></h3>
 </a>
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome-Web%20Store-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/whatsapp-web-designer/hdkdhbdempmjlhbdinealjgoeakmadbl)
 [![Firefox Add-on](https://img.shields.io/badge/Firefox-Add--on-FF7139?logo=firefox&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/whatsapp-web-designer/)
+[![Gallery](https://img.shields.io/badge/Marketplace-Gallery-722F37)](https://gallery.wawebdesigner.com)
 [![Rating](https://img.shields.io/badge/Rating-4.3%20⭐-yellow)](https://addons.mozilla.org/en-US/firefox/addon/whatsapp-web-designer/reviews/)
 [![Users](https://img.shields.io/badge/Active%20Users-1K%2B-brightgreen)]()
 [![Crowdin](https://badges.crowdin.net/whatsapp-web-designer/localized.svg)](https://crowdin.com/project/whatsapp-web-designer)
 
-A **cross-browser extension** (Chrome & Firefox) that gives users full control over WhatsApp Web's look and feel — themes, wallpapers, sounds, and more.
+A **cross-browser extension** (Chrome & Firefox) that gives users full control over WhatsApp Web's look and feel, plus a **full-stack marketplace** where the community shares what they make with it.
 
-**Features:**
-- 🎨 Apply preset themes or build and save your own from scratch
-- 🖼️ Set custom backgrounds for chats, the contact list & welcome screen
-- 📤 Import/export themes to share across devices or with friends
-- 🔊 Add custom sound effects for incoming messages
-- 📐 Toggle & resize the contacts sidebar to your liking
-- 🌍 Community-translated via an open [Crowdin project](https://crowdin.com/project/whatsapp-web-designer) — no repo access needed, anyone can help translate
+**The extension**
+- 🎨 Apply preset themes or build your own from scratch
+- 🖼️ Custom backgrounds for chats, the contact list & welcome screen
+- 🔊 Custom sounds for incoming messages · 📐 resizable contacts sidebar
+- 📤 Import/export themes and "moods" (theme + backgrounds + fonts + sound in one file)
+- 🌍 Community-translated on [Crowdin](https://crowdin.com/project/whatsapp-web-designer)
 
-> Want to see your language supported? [Join the translation effort on Crowdin →](https://crowdin.com/project/whatsapp-web-designer)
+**The marketplace** — creators upload an extension export; everyone else previews it on a live WhatsApp Web mockup, likes it, and downloads it back into the extension.
+- **Upload pipeline:** browser validates the export (schema + magic-byte checks) → direct upload to a Cloudflare Worker / R2 → AWS Lambda security scan → admin moderation. The UI polls the status and shows each stage live.
+- **Security:** httpOnly-cookie JWTs, TOTP 2FA, and step-up 2FA before editing or deleting published content. Eight separate token secrets, Argon2id, layered rate limits.
+- **Backend engineering:** Postgres full-text and trigram search, a Redis cache that keeps serving from the database when Redis is down, with stampede locks. Email is spread across four providers based on remaining quota, with automatic failover.
+- **Admin console:** moderation queue, user/theme bans, reports, and a platform-usage dashboard (R2, Cloudinary, email quotas).
+- **Ops:** native ARM64 Docker builds on GitHub Actions, zero-downtime blue/green deploys behind Caddy on an Oracle Ampere VM, one-click rollback.
 
-**Tech:** JavaScript (ES6) · IndexedDB · Browser Extension APIs · MVC Architecture  
-**Published on** Chrome Web Store & Mozilla Add-ons
-**Localized on** Crowdin
+**Tech:**
+Extension — `JavaScript (ES6)` · `IndexedDB` · `WebExtension APIs` · `MVC
+Web` — `Next.js 16` · `React 19` · `TypeScript` · `TanStack Query` · `Tailwind 4` · `Zod
+API` — `NestJS 11` · `Prisma` · `PostgreSQL 17` · `Redis` · `Cloudflare R2/Workers` · `AWS Lambda` · `Docker`
+
 
 ---
 
@@ -94,9 +101,9 @@ covering the entire platform from order lifecycle to real-time tracking and AI s
 
 
 ## 📫 Connect with Me
-- [LinkedIn](https://www.linkedin.com/in/omar-el-lethy/)  
-- [GitHub](https://github.com/ellethy-omar)  
-- Email✉️: [ellethyomar2004@gmail.com](mailto:ellethyomar2004@gmail.com)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-omar--el--lethy-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omar-el-lethy/)
+[![Email](https://img.shields.io/badge/Email-ellethyomar2004%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:ellethyomar2004@gmail.com)
+[![WAW Designer](https://img.shields.io/badge/Live-wawebdesigner.com-722F37)](https://wawebdesigner.com)
 
 ---
 *"Code is like humor. When you have to explain it, it’s bad."*  
