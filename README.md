@@ -1,7 +1,7 @@
 # Oh you're finally awake, let me introduce myself
 
 **Software Engineering Student | Full-Stack Developer**
-I build things that work — and when something breaks, I fix it.
+I build things that work, and when something breaks, I fix it.
 
 ---
 
@@ -26,7 +26,7 @@ I build things that work — and when something breaks, I fix it.
 [![Firefox Add-on](https://img.shields.io/badge/Firefox-Add--on-FF7139?logo=firefox&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/whatsapp-web-designer/)
 [![Gallery](https://img.shields.io/badge/Marketplace-Gallery-722F37)](https://gallery.wawebdesigner.com)
 [![Rating](https://img.shields.io/badge/Rating-4.3%20⭐-yellow)](https://addons.mozilla.org/en-US/firefox/addon/whatsapp-web-designer/reviews/)
-[![Users](https://img.shields.io/badge/Active%20Users-1K%2B-brightgreen)]()
+[![Users](https://img.shields.io/badge/Active%20Users-2K%2B-brightgreen)]()
 [![Crowdin](https://badges.crowdin.net/whatsapp-web-designer/localized.svg)](https://crowdin.com/project/whatsapp-web-designer)
 
 A **cross-browser extension** (Chrome & Firefox) that gives users full control over WhatsApp Web's look and feel, plus a **full-stack marketplace** where the community shares what they make with it.
